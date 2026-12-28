@@ -1,6 +1,5 @@
 extern crate core;
 
-use core::f64::math:;
 use std::fs;
 
 fn main() {
@@ -49,7 +48,7 @@ fn iteration_when_i_computed(seed: &str, i: usize) {
     // By solving using the quadratic formula for N, we can figure out what iteration
     // we need to get that letter.
     // (-b +- sqrt(b^2 - 4ac)) / 2a
-    let c = - 2 * (i - seed.len());
+    let c = -2 * (i as i32 - seed.len() as i32);
     let n = (-1.0 + f64::sqrt((1 - (4*c)) as f64)) / 2.0;
     let n = n.ceil() as usize; // Round up
     todo!()
